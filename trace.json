@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "agent_args": [
+      "A1"
+    ],
+    "output": "Refunded 500 for A1"
+  },
+  "steps": [
+    {
+      "name": "get_order",
+      "args": [
+        "A1"
+      ],
+      "kwargs": {},
+      "live": false,
+      "result": {
+        "id": "A1",
+        "amount": 500,
+        "delivered": true
+      },
+      "error": null,
+      "time": 1797163666.4674752
+    },
+    {
+      "name": "refund",
+      "args": [
+        "A1",
+        500
+      ],
+      "kwargs": {},
+      "live": false,
+      "result": "Refunded 500 for A1",
+      "error": null,
+      "time": 1797163666.4698715
+    }
+  ]
+}

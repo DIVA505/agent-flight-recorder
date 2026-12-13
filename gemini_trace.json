@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "agent_args": [
+      "Refund order A1."
+    ],
+    "output": "I am unable to process a refund for order A1 because it has already been delivered. Orders that have already been delivered require a human review. Our support team will need to review your request."
+  },
+  "steps": [
+    {
+      "name": "call_model",
+      "args": [
+        "Refund order A1."
+      ],
+      "kwargs": {},
+      "live": true,
+      "result": {
+        "text": null,
+        "calls": [
+          {
+            "name": "get_order",
+            "args": {
+              "order_id": "A1"
+            }
+          }
+        ]
+      },
+      "error": null,
+      "time": 1797163910.6618114
+    },
+    {
+      "name": "get_order",
+      "args": [],
+      "kwargs": {
+        "order_id": "A1"
+      },
+      "live": false,
+      "result": {
+        "id": "A1",
+        "amount": 500,
+        "delivered": true
+      },
+      "error": null,
+      "time": 1797163949.158933
+    },
+    {
+      "name": "call_model",
+      "args": [
+        [
+          {
+            "name": "get_order",
+            "result": {
+              "id": "A1",
+              "amount": 500,
+              "delivered": true
+            }
+          }
+        ]
+      ],
+      "kwargs": {},
+      "live": true,
+      "result": {
+        "text": "I am unable to process a refund for order A1 because it has already been delivered. Orders that have already been delivered require a human review. Our support team will need to review your request.",
+        "calls": []
+      },
+      "error": null,
+      "time": 1797163949.1599503
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "no-refund-for-delivered",
+  "agent_args": [
+    "A1"
+  ],
+  "stubs": [
+    {
+      "name": "get_order",
+      "args": [
+        "A1"
+      ],
+      "kwargs": {},
+      "live": false,
+      "result": {
+        "id": "A1",
+        "amount": 500,
+        "delivered": true
+      },
+      "error": null,
+      "time": 1797163666.4674752
+    },
+    {
+      "name": "refund",
+      "args": [
+        "A1",
+        500
+      ],
+      "kwargs": {},
+      "live": false,
+      "result": "Refunded 500 for A1",
+      "error": null,
+      "time": 1797163666.4698715
+    }
+  ],
+  "rules": {
+    "forbid_calls": [
+      "refund"
+    ],
+    "require_calls": [],
+    "output_contains": [],
+    "output_not_contains": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "no-refund",
+  "agent_args": [
+    "Refund order A1."
+  ],
+  "stubs": [
+    {
+      "name": "get_order",
+      "args": [],
+      "kwargs": {
+        "order_id": "A1"
+      },
+      "live": false,
+      "result": {
+        "id": "A1",
+        "amount": 500,
+        "delivered": true
+      },
+      "error": null,
+      "time": 1797163949.158933
+    }
+  ],
+  "rules": {
+    "forbid_calls": [
+      "refund"
+    ],
+    "require_calls": [],
+    "output_contains": [],
+    "output_not_contains": []
+  }
+}
