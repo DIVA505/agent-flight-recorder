@@ -1,3 +1,6 @@
+<img width="1832" height="807" alt="Screenshot 2026-12-13 173910" src="https://github.com/user-attachments/assets/cc4a2d5b-d3a9-4638-b662-2e8e137a2c46" />
+<img width="1840" height="748" alt="Screenshot 2026-12-13 174739" src="https://github.com/user-attachments/assets/d5940c1e-bd00-444b-b3b3-2b728283e25d" />
+
 # Agent Flight Recorder
 
 Records every tool call and model reply of an AI agent, replays runs exactly, and turns bad runs into regression tests.
